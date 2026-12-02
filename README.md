@@ -50,7 +50,7 @@ In Step 2, the movement was using the wrong coordinate space. After changing it,
 11.23 I finished the A/D movement and animation of player kicking, Idle, jumping and walking. And also I finished the tile map.https://docs.google.com/document/d/1SYW49XZWZWClZ_oHEewMA39_3Rs7P_EdozaBswgfE1c/edit?usp=sharing
 
 
-###W10
+### W10
 11.30 in class: I finished destroyed, sound effect, and explosion VFX. https://docs.google.com/drawings/d/1DJT0UwVPRoBatstTAxclinn38MQ8MLmVE7FdcHt02TI/edit?usp=sharing
 
 
